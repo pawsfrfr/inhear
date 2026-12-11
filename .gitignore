@@ -1,0 +1,53 @@
+# Personal email data
+*.pst
+*.ost
+*.eml
+*.msg
+*.mbox
+
+# Databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+
+# Extracted attachments and temporary data
+/attachments/
+/temp/
+
+# Build output and packaged distributions
+/build/
+/build-*/
+/dist/
+/inhear-portable/
+/inhear-windows-x64.zip
+
+# Logs and local secrets
+*.log
+.env
+.env.*
+*.pem
+*.key
+
+# Compiled binaries and debug files
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+
+# IDE and local CMake settings
+.vs/
+.idea/
+CMakeUserPresets.json
+
+# libpff generated build files
+/external/libpff/vs2026/
+/external/libpff/converter.log
+
+# Local dependency build output
+/external/libpff/**/*.log
+'@ | Add-Content .\.gitignore
+# Unused parser generator tools
+/external/win_flex_bison/

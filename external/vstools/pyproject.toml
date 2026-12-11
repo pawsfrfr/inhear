@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vstools"
+version = "20260927"
+description = "Visual Studio tools for the libyal projects"
+maintainers = [
+    { name = "Joachim Metz", email = "joachim.metz@gmail.com" },
+]
+license = "Apache-2.0"
+license-files = ["ACKNOWLEDGEMENTS", "AUTHORS", "LICENSE"]
+readme = "README.md"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python",
+]
+requires-python = ">=3.10"
+
+[project.scripts]
+msvscpp_convert = "vstools.scripts.msvscpp_convert:Main"
+
+[project.urls]
+Homepage = "https://github.com/libyal/vstools"
+Repository = "https://github.com/libyal/vstools"
+
+[tool.black]
+line-length = 88
+target-version = ["py310"]
+include = "\\.pyi?$"
+
+[tool.docformatter]
+black = true
+non-cap = ["int:", "str:"]
+non-strict = true
+
+[tool.l2tdevtools]
+name = "vstools"
+status = "alpha"
+description = """
+Visual Studio tools for the libyal projects. \
+"""
+
+[tool.setuptools]
+package-dir = {"vstools" = "vstools"}
